@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* custom styles for hero device frame and subtle shadows */
+.hero-device {
+  box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+  border-radius: 22px;
+  overflow: hidden;
+  background: white;
+}
+
+/* floating card effect like in screenshots */
+.section-card {
+  background: rgba(255,255,255,0.96);
+  border-radius: 12px;
+  box-shadow: 0 8px 26px rgba(0,0,0,0.18);
+}
+
+/* nice red button gradient */
+.btn-red {
+  background-image: linear-gradient(180deg, #e23a3f, #9d1015);
+  color: white;
+  padding: 0.7rem 1.25rem;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(154, 28, 28, 0.4);
+}
+
+/* decorative diagonal separator */
+.diagonal {
+  transform: skewY(-6deg);
+  transform-origin: 100% 0;
+}
